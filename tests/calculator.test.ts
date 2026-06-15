@@ -26,4 +26,12 @@ describe('Calculator (Q1 - Unit Tests)', () => {
   test('power 2^3 = 8', () => {
   expect(calc.power(2, 3)).toBe(8);
 });
+test('square root of 9 is 3', () => {
+  expect(calc.sqrt(9)).toBe(3);
+});
+
+test('square root of 2 is approximately 1.414', () => {
+  expect(calc.sqrt(2)).toBeCloseTo(1.414, 3);
+});
+
 });
