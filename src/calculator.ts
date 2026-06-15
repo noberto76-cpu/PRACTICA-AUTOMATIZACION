@@ -15,10 +15,18 @@ export class Calculator {
   divide(a: number, b: number): number {
     if (b === 0) throw new Error('Division by zero');
     return a / b;
-  }  // ← esta llave faltaba
+  }  
 
   // Añadimos el método power 
   power(a: number, b: number): number {
     return Math.pow(a, b);
   }
+
+sqrt(a: number): number {
+  if (a < 0) throw new Error('Square root of negative number not allowed');
+  return Math.sqrt(a);
+}
+
+
+
 }  // ← esta llave cierra la clase
