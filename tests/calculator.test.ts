@@ -23,4 +23,7 @@ describe('Calculator (Q1 - Unit Tests)', () => {
   test('divides 10 / 2 = 5', () => {
     expect(calc.divide(10, 2)).toBe(5);
   });
+  test('power 2^3 = 8', () => {
+  expect(calc.power(2, 3)).toBe(8);
+});
 });
