@@ -12,7 +12,8 @@ export class Calculator {
   }
 
   // De momento la división no está implementada (La haremos con TDD)
-  divide(a: number, b: number): number {
-    throw new Error('Not implemented');
-  }
+ divide(a: number, b: number): number {
+  if (b === 0) throw new Error('Division by zero');
+  return a / b;
+}
 }
